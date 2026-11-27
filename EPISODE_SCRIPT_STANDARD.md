@@ -29,6 +29,19 @@ TMTC is a conversation between two hosts, **John and Febriana**, in which one **
 
 **Do not omit motive evidence for brevity.** Research specifically why people acted as alleged: relationship history, jealousy, threats, financial stakes, custody, deception, court testimony, prior conduct, relevant messages, searches, and the prosecution's actual motive theory. Present in context, with who said it and when. Distinguish documented facts, testimony, prosecutor's inference, defence claims, and unresolved possibilities.
 
+## Story-specific completeness check (refined November 27, 2026)
+
+Before finalizing each episode, answer these questions **inside the narrative**, in the order listeners naturally need them:
+
+- **Where?** Name the town, region and country early; give a geographic comparison when location is otherwise unfamiliar.
+- **Who to whom?** Explain each central person's relationship to the others, including whether they were close, estranged, protective, financially dependent or in conflict. Keep disputed characterizations attributed.
+- **Why were they together?** Explain the actual invitation, meeting, journey or arrangement that brought participants to the scene, including its stated purpose and any alleged pretext.
+- **How did the crucial object or opportunity arise?** Trace the alleged source of a weapon, poison, access, transport or digital account. If investigators could not prove the exact source, say so explicitly, and distinguish prosecution theories from established facts.
+- **What was the specific motive evidence?** Give the few meaningful exchanges, actions and contextual details supporting the alleged motive, and competing testimony, rather than a vague summary such as 'the relationship was strained'.
+- **What did the sentence mean?** Explain minimum parole periods, eligibility versus guaranteed release, consecutive terms, and any later appeal that materially changed the outcome.
+
+**Length control:** Replace vague psychological generalizations, redundant caveats, generic transitions and decorative details with the specific answers above. Keep the substantive narration close to the approved Mamta length (approximately 1,500–1,800 spoken words when appropriate), rather than doubling it. Preserve genuine 5–8 discussion breaks and the revelation sequence. Give listeners details that change how they understand a person, choice, or piece of evidence; omit peripheral trivia.
+
 ## Discussion and psychology
 
 - Aim for about **5–8 substantial DISCUSS WITH [LISTENER]** moments, not decorative [PAUSE] markers. Place them **before** the next major discovery so the listener can genuinely hypothesize.
