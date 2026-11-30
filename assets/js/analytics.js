@@ -16,3 +16,13 @@
     send_page_view: true
   });
 })();
+
+// Cloudflare Web Analytics (separate site property; Google Analytics remains unchanged).
+(() => {
+  if (document.querySelector('script[src*="static.cloudflareinsights.com/beacon.min.js"]')) return;
+  const beacon = document.createElement("script");
+  beacon.type = "module";
+  beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+  beacon.setAttribute("data-cf-beacon", JSON.stringify({token: "a482542b8e424291a1b1064284389847"}));
+  document.head.appendChild(beacon);
+})();
