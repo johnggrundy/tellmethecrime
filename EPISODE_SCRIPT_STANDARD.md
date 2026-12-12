@@ -59,6 +59,16 @@ Before finalizing each episode, answer these questions **inside the narrative**,
 - Show verdict date and sentencing status **as of the last fact check**. Never claim an unconfirmed future result.
 - Keep a **selected-source appendix** with direct URLs and a brief note of what each source substantiates.
 
+## Evidence-first narration and clarity (John's Episode 43 feedback, December 11, 2026)
+
+- For each consequential piece of evidence, establish who produced it, when, where, who received or witnessed it, how investigators obtained it, what it contained, and what it does and does not establish. For digital evidence distinguish device, platform, sender/recipient, recording versus message, audio/video/text, recovery and corroboration where known. Do not imply an evidentiary chain that is unverified.
+- When wording matters, use short, accurately attributed, verified verbatim quotations rather than substituting a paraphrase. Identify the speaker or writer, recipient and context. Let listeners hear the evidence before interpreting it; distinguish excerpts, paraphrases, testimony and established facts.
+- Audit every statement and question for unambiguous referents: name the people, actions, competing explanations and evidence explicitly. Avoid vague terms such as “both,” “they,” “that,” or “threatening” when their meaning is not immediately clear; specify who threatened whom, what was said, and how the interaction relates to later events.
+- Anticipate a first-time listener asking how we know, where evidence came from, why people were interacting, what their relationships were, and whether the evidence supports a competing explanation. Give the relevant context before the reveal, not as a later repair. Clearly mark information that cannot be verified; do not invent it.
+- Prefer naturally arising discussion from the actual evidence over forced prompts. Let John and Feb independently interpret a quote, assess competing accounts, or evaluate the evidentiary weight before revealing the next fact. Questions must be self-contained and specific, without telegraphing the answer.
+- Keep a compact two-column recording script and separate quick-reference sheet when requested. Replace vague interpretation and filler with useful facts, rather than materially lengthening the episode. For a 20-minute target, budget narration plus genuine discussion time.
+- Final audit: read as a first-time listener and challenge every consequential claim for provenance, relationship context, alternative interpretation, and clear referents. Confirm the source supports the exact claim and quotation, and preserve unresolved uncertainty.
+
 ## Website and Buzzsprout
 
 - Standard title format: **Episode N: Intriguing Title - The [Case] Case** when case suffix is actually used by the release; use the **exact released title** rather than inventing a suffix.
